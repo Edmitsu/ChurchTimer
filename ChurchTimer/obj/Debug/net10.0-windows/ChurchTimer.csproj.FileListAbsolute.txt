@@ -1,0 +1,14 @@
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\bin\Debug\net10.0-windows\ChurchTimer.exe
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\bin\Debug\net10.0-windows\ChurchTimer.deps.json
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\bin\Debug\net10.0-windows\ChurchTimer.runtimeconfig.json
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\bin\Debug\net10.0-windows\ChurchTimer.dll
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\bin\Debug\net10.0-windows\ChurchTimer.pdb
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\ChurchTimer.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\ChurchTimer.AssemblyInfoInputs.cache
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\ChurchTimer.AssemblyInfo.cs
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\ChurchTimer.csproj.CoreCompileInputs.cache
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\ChurchTimer.dll
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\refint\ChurchTimer.dll
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\ChurchTimer.pdb
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\ChurchTimer.genruntimeconfig.cache
+C:\Users\edbar\OneDrive\Área de Trabalho\ChurchTimer\ChurchTimer\obj\Debug\net10.0-windows\ref\ChurchTimer.dll
